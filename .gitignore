@@ -24,3 +24,7 @@ pnpm-debug.log*
 .idea/
 
 resources/*
+
+# macOS Finder metadata and Python bytecode
+__pycache__/
+*.py[cod]
